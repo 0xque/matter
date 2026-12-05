@@ -1,0 +1,3 @@
+Clay Plaster - Amal Kumar / Poly Haven - https://polyhaven.com/a/clay_plaster - CC0
+Clay006 - ambientCG - https://ambientcg.com/view?id=Clay006 - CC0
+Adapted albedo, OpenGL normal and roughness maps. Paper texture procedurally created for Common Matter.
